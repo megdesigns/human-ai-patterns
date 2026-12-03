@@ -2,7 +2,7 @@
 
 Design patterns that help people see what AI knows, check where an answer came from, and stay in control.
 
-**[Open the Figma library](https://www.figma.com/design/YqEqVIuX639b3zh9ljDinP/Research)** · **[Download the Claude skill](https://github.com/megdesigns/human-ai-patterns/releases/download/claude-skill-v1.0.0/ai-interface-design.zip)** · [Review checklist](principles.md#reviewers-short-list)
+**[Open the Figma library](https://www.figma.com/design/YqEqVIuX639b3zh9ljDinP/Research)** · **[Download the Claude skill](https://github.com/megdesigns/human-ai-patterns/releases/download/claude-skill-v1.0.1/ai-interface-design.zip)** · [Review checklist](principles.md#reviewers-short-list)
 
 ![Document review prototype showing uncertainty, claim-level sources, and an approval step](docs/images/screen-web-document-review.png)
 
