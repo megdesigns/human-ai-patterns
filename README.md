@@ -2,6 +2,8 @@
 
 Patterns for designing AI interfaces that people can trust, steer, and recover from.
 
+**[Download the Claude skill (.zip)](https://github.com/megdesigns/human-ai-patterns/releases/download/claude-skill-v1.0.0/ai-interface-design.zip)**. In Claude, go to **Customize → Skills → Upload a skill** and upload the ZIP as-is. No cloning required.
+
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-111.svg)](LICENSE)
 [![Patterns](https://img.shields.io/badge/patterns-4-111.svg)](patterns/)
 [![Principles](https://img.shields.io/badge/principles-6-111.svg)](principles.md)
