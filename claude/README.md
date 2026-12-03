@@ -2,7 +2,7 @@
 
 ## Claude web or desktop
 
-1. [Download the skill ZIP](https://github.com/megdesigns/human-ai-patterns/releases/download/claude-skill-v1.0.0/ai-interface-design.zip).
+1. [Download the skill ZIP](https://github.com/megdesigns/human-ai-patterns/releases/download/claude-skill-v1.0.1/ai-interface-design.zip).
 2. In Claude, open **Customize → Skills → Upload a skill** and choose the ZIP as-is. No cloning or unzipping.
 
 ## Claude Code
